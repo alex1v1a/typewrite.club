@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Software team reviewing code and planning tasks on a shared table</title>
+  <desc id="desc">Original Paper Trail editorial image for Software team reviewing code and planning tasks on a shared table.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1f2937"/>
+      <stop offset="58%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <pattern id="grid" width="55" height="55" patternUnits="userSpaceOnUse">
+      <path d="M 0 0 H 80 M 0 0 V 80" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.08"/>
+    </pattern>
+    <filter id="soft">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+    <style>
+      .kicker { font: 700 18px Arial, sans-serif; letter-spacing: 3px; text-transform: uppercase; fill: #f8fafc; opacity: .78; }
+      .title { font: 700 46px Arial, sans-serif; fill: #fff; }
+      .meta { font: 600 22px Arial, sans-serif; fill: #f8fafc; opacity: .88; }
+    </style>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <circle cx="227" cy="157" r="207" fill="#ffffff" opacity="0.1" filter="url(#soft)"/>
+  <circle cx="918" cy="443" r="217" fill="#000000" opacity="0.16" filter="url(#soft)"/>
+  <path d="M0 553 C220 507 350 658 600 592 C835 503 970 627 1200 533 V675 H0 Z" fill="#020617" opacity="0.22"/>
+  <g opacity="0.96">
+    
+    <rect x="710" y="140" width="420" height="300" rx="26" fill="#020617" opacity="0.42" stroke="#64748b" stroke-width="6"/>
+    <path d="M760 215 h310 M760 270 h230 M760 325 h242 M760 380 h230" stroke="#ffffff" stroke-width="16" stroke-linecap="round" opacity="0.62"/>
+    <circle cx="790" cy="172" r="12" fill="#64748b"/>
+    <circle cx="830" cy="172" r="12" fill="#f59e0b"/>
+    <circle cx="870" cy="172" r="12" fill="#ffffff" opacity="0.7"/>
+    <path d="M1010 500 l92 -92 l-92 -92" fill="none" stroke="#f59e0b" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+  </g>
+  <rect x="72" y="132" width="570" height="384" rx="34" fill="#020617" opacity="0.34"/>
+  <text x="92" y="205" class="kicker">Paper Trail / Developer Productivity</text>
+  <text x="92" y="278" class="title">Software team reviewing code</text>
+      <text x="92" y="336" class="title">and planning tasks on a shared</text>
+      <text x="92" y="394" class="title">table</text>
+  <text x="92" y="478" class="meta">Original editorial image</text>
+</svg>

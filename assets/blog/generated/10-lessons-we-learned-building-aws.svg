@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">10 Lessons We Learned Building AWS</title>
+  <desc id="desc">Original Paper Trail editorial image for 10 Lessons We Learned Building AWS.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="58%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+    <pattern id="grid" width="54" height="54" patternUnits="userSpaceOnUse">
+      <path d="M 0 0 H 80 M 0 0 V 80" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.08"/>
+    </pattern>
+    <filter id="soft">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+    <style>
+      .kicker { font: 700 18px Arial, sans-serif; letter-spacing: 3px; text-transform: uppercase; fill: #e0f2fe; opacity: .78; }
+      .title { font: 700 46px Arial, sans-serif; fill: #fff; }
+      .meta { font: 600 22px Arial, sans-serif; fill: #e0f2fe; opacity: .88; }
+    </style>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <circle cx="220" cy="120" r="160" fill="#ffffff" opacity="0.1" filter="url(#soft)"/>
+  <circle cx="895" cy="470" r="200" fill="#000000" opacity="0.16" filter="url(#soft)"/>
+  <path d="M0 530 C220 530 350 635 600 615 C835 480 970 650 1200 510 V675 H0 Z" fill="#020617" opacity="0.22"/>
+  <g opacity="0.96">
+    
+    <rect x="710" y="140" width="420" height="300" rx="26" fill="#020617" opacity="0.42" stroke="#0ea5e9" stroke-width="6"/>
+    <path d="M760 215 h310 M760 270 h210 M760 325 h260 M760 380 h230" stroke="#ffffff" stroke-width="16" stroke-linecap="round" opacity="0.62"/>
+    <circle cx="790" cy="172" r="12" fill="#0ea5e9"/>
+    <circle cx="830" cy="172" r="12" fill="#22c55e"/>
+    <circle cx="870" cy="172" r="12" fill="#ffffff" opacity="0.7"/>
+    <path d="M1010 500 l92 -92 l-92 -92" fill="none" stroke="#22c55e" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+  </g>
+  <rect x="72" y="132" width="570" height="384" rx="34" fill="#020617" opacity="0.34"/>
+  <text x="92" y="205" class="kicker">Paper Trail / Tech</text>
+  <text x="92" y="278" class="title">10 Lessons We Learned Building</text>
+      <text x="92" y="336" class="title">AWS</text>
+  <text x="92" y="478" class="meta">Original editorial image</text>
+</svg>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">7 Lessons We Learned Building NZTE</title>
+  <desc id="desc">Original Paper Trail editorial image for 7 Lessons We Learned Building NZTE.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#052e2b"/>
+      <stop offset="58%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#84cc16"/>
+    </linearGradient>
+    <pattern id="grid" width="54" height="54" patternUnits="userSpaceOnUse">
+      <path d="M 0 0 H 80 M 0 0 V 80" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.08"/>
+    </pattern>
+    <filter id="soft">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+    <style>
+      .kicker { font: 700 18px Arial, sans-serif; letter-spacing: 3px; text-transform: uppercase; fill: #ecfeff; opacity: .78; }
+      .title { font: 700 46px Arial, sans-serif; fill: #fff; }
+      .meta { font: 600 22px Arial, sans-serif; fill: #ecfeff; opacity: .88; }
+    </style>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <circle cx="296" cy="156" r="176" fill="#ffffff" opacity="0.1" filter="url(#soft)"/>
+  <circle cx="829" cy="394" r="201" fill="#000000" opacity="0.16" filter="url(#soft)"/>
+  <path d="M0 544 C220 516 350 649 600 601 C835 494 970 636 1200 524 V675 H0 Z" fill="#020617" opacity="0.22"/>
+  <g opacity="0.96">
+    
+      <path d="M690 475 C780 335 858 398 930 270 C980 365 1040 380 1115 475 Z" fill="#14b8a6" opacity="0.75"/>
+      <path d="M650 525 C760 390 840 460 930 342 C1010 438 1090 422 1160 525 Z" fill="#84cc16" opacity="0.55"/>
+      <path d="M795 205 C850 250 853 315 810 360 C920 335 972 246 935 150 C908 210 860 205 795 205 Z" fill="#ffffff" opacity="0.18"/>
+      <circle cx="980" cy="155" r="54" fill="#ffffff" opacity="0.13"/>
+  </g>
+  <rect x="72" y="132" width="570" height="384" rx="34" fill="#020617" opacity="0.34"/>
+  <text x="92" y="205" class="kicker">Paper Trail / Nz</text>
+  <text x="92" y="278" class="title">7 Lessons We Learned Building</text>
+      <text x="92" y="336" class="title">NZTE</text>
+  <text x="92" y="478" class="meta">Original editorial image</text>
+</svg>

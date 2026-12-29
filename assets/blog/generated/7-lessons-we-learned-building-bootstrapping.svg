@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">7 Lessons We Learned Building bootstrapping</title>
+  <desc id="desc">Original Paper Trail editorial image for 7 Lessons We Learned Building bootstrapping.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="58%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#facc15"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 0 0 H 80 M 0 0 V 80" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.08"/>
+    </pattern>
+    <filter id="soft">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+    <style>
+      .kicker { font: 700 18px Arial, sans-serif; letter-spacing: 3px; text-transform: uppercase; fill: #fff7ed; opacity: .78; }
+      .title { font: 700 46px Arial, sans-serif; fill: #fff; }
+      .meta { font: 600 22px Arial, sans-serif; fill: #fff7ed; opacity: .88; }
+    </style>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <circle cx="284" cy="164" r="194" fill="#ffffff" opacity="0.1" filter="url(#soft)"/>
+  <circle cx="881" cy="446" r="219" fill="#000000" opacity="0.16" filter="url(#soft)"/>
+  <path d="M0 516 C220 544 350 621 600 629 C835 466 970 664 1200 496 V675 H0 Z" fill="#020617" opacity="0.22"/>
+  <g opacity="0.96">
+    
+      <path d="M720 472 L830 365 L930 410 L1068 236" fill="none" stroke="#f97316" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="720" cy="472" r="18" fill="#facc15"/>
+      <circle cx="830" cy="365" r="18" fill="#facc15"/>
+      <circle cx="930" cy="410" r="18" fill="#facc15"/>
+      <circle cx="1068" cy="236" r="18" fill="#facc15"/>
+      <rect x="720" y="505" width="82" height="73" rx="10" fill="#ffffff" opacity="0.18"/>
+      <rect x="835" y="470" width="82" height="99" rx="10" fill="#ffffff" opacity="0.22"/>
+      <rect x="950" y="435" width="82" height="132" rx="10" fill="#ffffff" opacity="0.26"/>
+  </g>
+  <rect x="72" y="132" width="570" height="384" rx="34" fill="#020617" opacity="0.34"/>
+  <text x="92" y="205" class="kicker">Paper Trail / Startup</text>
+  <text x="92" y="278" class="title">7 Lessons We Learned Building</text>
+      <text x="92" y="336" class="title">bootstrapping</text>
+  <text x="92" y="478" class="meta">Original editorial image</text>
+</svg>

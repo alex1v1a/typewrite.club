@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover how on-device AI is revolutionizing mobile apps in 2026. Learn about edge computing, privacy-first ML, and practical implementation strategies for developers.">
+    <meta name="author" content="Paper Trail">
+    <meta name="keywords" content="on-device AI, mobile machine learning, edge computing, AI app development, TensorFlow Lite, Core ML, privacy-first AI, mobile UX 2026">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="On-Device AI: The Next Frontier in Mobile App Development">
+    <meta property="og:description" content="How edge computing and on-device machine learning are transforming mobile experiences while keeping user data private.">
+    <meta property="og:image" content="/assets/blog/generated/on-device-ai-mobile-apps-2026.svg">
+    <meta property="og:url" content="https://papertrail.nz/blog/posts/on-device-ai-mobile-apps-2026.html">
+    <meta property="og:site_name" content="The Paper Trail">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="On-Device AI: The Next Frontier in Mobile App Development">
+    <meta name="twitter:description" content="How edge computing and on-device machine learning are transforming mobile experiences while keeping user data private.">
+    <meta name="twitter:image" content="/assets/blog/generated/on-device-ai-mobile-apps-2026.svg">
+    
+    <title>On-Device AI: The Next Frontier in Mobile App Development | The Paper Trail</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: #ffffff; color: #111111; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+        img { max-width: 100%; height: auto; display: block; }
+        a { text-decoration: none; color: inherit; }
+        ul { list-style: none; }
+        
+        .site-header { position: sticky; top: 0; background: rgba(255,255,255,0.95); backdrop-filter: blur(12px); border-bottom: 1px solid #e5e5e5; z-index: 100; }
+        .header-container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+        .main-nav { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+        .brand { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 15px; }
+        .brand-logo { width: 28px; height: 28px; }
+        .nav-blog-title { font-family: 'Newsreader', Georgia, serif; font-size: 18px; font-weight: 500; }
+        .btn { display: inline-flex; align-items: center; justify-content: center; padding: 8px 14px; font-size: 13px; font-weight: 500; border-radius: 8px; cursor: pointer; border: none; }
+        .btn-primary { background: #dc2626; color: white; }
+        .btn-primary:hover { background: #b91c1c; }
+        .btn-white { background: white; color: #dc2626; }
+        .btn-white:hover { background: #f9fafb; }
+        
+        .article-header { padding: 64px 24px 32px; text-align: center; max-width: 800px; margin: 0 auto; }
+        .article-meta { display: flex; align-items: center; justify-content: center; gap: 16px; margin-bottom: 24px; font-size: 14px; flex-wrap: wrap; }
+        .article-category { color: #dc2626; font-weight: 600; }
+        .article-date { color: #666; }
+        .reading-time { color: #888; }
+        .article-title { font-family: 'Newsreader', Georgia, serif; font-size: 42px; line-height: 1.2; margin-bottom: 24px; }
+        @media (max-width: 640px) { .article-title { font-size: 28px; } }
+        
+        .article-hero { max-width: 1000px; margin: 0 auto 48px; padding: 0 24px; }
+        .article-hero-image { aspect-ratio: 16/9; background: #1a1a2e; border-radius: 12px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+        .article-hero-image img { width: 100%; height: 100%; object-fit: cover; }
+        .article-hero-caption { text-align: center; font-size: 14px; color: #666; margin-top: 12px; font-style: italic; }
+        
+        .article-content { max-width: 720px; margin: 0 auto; padding: 0 24px 64px; }
+        .article-content h2 { font-family: 'Newsreader', Georgia, serif; font-size: 28px; margin: 48px 0 16px; color: #111; }
+        .article-content h3 { font-family: 'Newsreader', Georgia, serif; font-size: 22px; margin: 32px 0 12px; color: #222; }
+        .article-content p { font-size: 17px; line-height: 1.8; margin-bottom: 20px; color: #333; }
+        .article-content ul { list-style: disc; padding-left: 24px; margin-bottom: 20px; }
+        .article-content li { font-size: 17px; line-height: 1.8; margin-bottom: 8px; color: #333; }
+        .article-content blockquote { border-left: 4px solid #dc2626; padding-left: 24px; margin: 32px 0; font-style: italic; color: #555; font-size: 18px; }
+        .article-content a { color: #dc2626; text-decoration: underline; }
+        .article-content a:hover { color: #b91c1c; }
+        .article-content strong { font-weight: 600; color: #111; }
+        
+        .image-figure { margin: 32px 0; }
+        .image-figure img { width: 100%; border-radius: 12px; }
+        .image-caption { text-align: center; font-size: 14px; color: #666; margin-top: 12px; font-style: italic; }
+        
+        .video-embed { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; background: #000; border-radius: 12px; margin: 32px 0; }
+        .video-embed iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none; }
+        .video-caption { text-align: center; font-size: 14px; color: #666; margin-top: 12px; font-style: italic; }
+        
+        .references-section { background: #f8fafc; padding: 32px; border-radius: 12px; margin: 48px 0; }
+        .references-section h3 { font-family: 'Newsreader', Georgia, serif; font-size: 24px; margin-bottom: 20px; color: #111; }
+        .references-list { list-style: none; padding: 0; }
+        .references-list li { margin-bottom: 12px; font-size: 15px; line-height: 1.6; }
+        .references-list a { color: #dc2626; text-decoration: underline; }
+        .references-list a:hover { color: #b91c1c; }
+        
+        .cta-box { background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%); color: white; padding: 32px; border-radius: 12px; margin: 48px 0; text-align: center; }
+        .cta-box h3 { font-family: 'Newsreader', Georgia, serif; font-size: 24px; margin-bottom: 12px; }
+        .cta-box p { color: rgba(255,255,255,0.9); margin-bottom: 20px; font-size: 16px; line-height: 1.6; }
+        
+        .site-footer { background: #fafafa; border-top: 1px solid #e5e5e5; padding: 48px 0 24px; }
+        .footer-container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; margin-bottom: 48px; }
+        @media (max-width: 768px) { .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; } }
+        @media (max-width: 480px) { .footer-grid { grid-template-columns: 1fr; } }
+        .footer-description { font-size: 14px; color: #666; max-width: 280px; margin-top: 12px; }
+        .footer-links h4 { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 16px; }
+        .footer-links li { margin-bottom: 10px; }
+        .footer-links a { font-size: 14px; color: #666; transition: color 0.2s ease; }
+        .footer-links a:hover { color: #111; }
+        .footer-bottom { padding-top: 24px; border-top: 1px solid #e5e5e5; text-align: center; }
+        .footer-bottom p { font-size: 13px; color: #888; }
+    </style>
+    <link rel="stylesheet" href="/blog/dark-fix.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-container">
+            <nav class="main-nav">
+                <a href="/" class="brand">
+                    <svg class="brand-logo" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="48" height="48" rx="8" fill="#dc2626"/>
+                        <path d="M14 12h20v4H14v-4zm0 10h20v4H14v-4zm0 10h14v4H14v-4z" fill="white"/>
+                    </svg>
+                    <span>Paper Trail</span>
+                </a>
+                <div class="nav-center">
+                    <a href="/blog/" class="nav-blog-title">The Paper Trail</a>
+                </div>
+                <div class="nav-right">
+                    <a href="/blog/#newsletter" class="btn btn-primary">Subscribe</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <header class="article-header">
+            <div class="article-meta">
+                <span class="article-category">AI &amp; Machine Learning</span>
+                <span class="article-date">April 27, 2026</span>
+                <span class="reading-time">10 min read</span>
+            </div>
+            <h1 class="article-title">On-Device AI: The Next Frontier in Mobile App Development</h1>
+        </header>
+        
+        <div class="article-hero">
+            <div class="article-hero-image">
+                <img src="/assets/blog/generated/on-device-ai-mobile-apps-2026.svg" alt="On-Device AI: The Next Frontier in Mobile App Development editorial illustration">
+            </div>
+            <p class="article-hero-caption">On-device AI brings the power of machine learning directly to users' pockets—no cloud required</p>
+        </div>
+        
+        <article class="article-content">
+            <p>The cloud has been the default home for artificial intelligence since the generative AI boom began. But in 2026, a quiet revolution is unfolding inside the smartphones in our pockets. <strong>On-device AI</strong>—machine learning models that run locally on phones and tablets—is moving from experimental curiosity to production necessity, driven by three forces: privacy demands, latency requirements, and the staggering efficiency of modern mobile chips.</p>
+            
+            <p>At Paper Trail, we've watched this shift reshape how developers architect mobile experiences. What started as a niche concern for privacy-focused apps has become a mainstream strategy. According to <a href="https://www.businessofapps.com/data/ai-app-market/" target="_blank">Business of Apps</a>, thousands of apps are now integrating AI capabilities, but the smartest builders are increasingly choosing edge computing over cloud dependency. Here's why—and how you can join them.</p>
+
+            <blockquote>
+                "The future of AI isn't about bigger models in bigger data centers. It's about putting the right model, right-sized for the task, exactly where the user needs it."
+            </blockquote>
+            
+            <h2>Why On-Device AI Is Taking Over in 2026</h2>
+            
+            <p>The statistics tell a compelling story. <a href="https://base44.com/blog/app-development-statistics" target="_blank">Base44's 2026 app development report</a> reveals that <strong>AI adoption has reached 84%</strong> across new mobile projects, but more tellingly, <strong>40% of new enterprise applications now feature task-specific AI agents</strong>—and a growing portion of these run entirely on-device. The reasons extend far beyond the obvious privacy benefits.</p>
+            
+            <h3>1. Privacy-First by Design</h3>
+            
+            <p>With GDPR, CCPA, and emerging AI regulations tightening data governance, sending user data to external servers carries increasing legal and reputational risk. On-device AI eliminates this concern entirely. Health data, personal photos, conversation patterns, behavioral analytics—none of it needs to leave the device.</p>
+            
+            <p>As <a href="https://www.metaappdesigns.com/blog/how-ai-is-revolutionizing-mobile-app-development-in-2026/" target="_blank">Meta App Designs documented</a>, healthcare apps using on-device processing can maintain strict HIPAA and GDPR compliance while still delivering sophisticated AI features like diagnostic assistance and chronic condition monitoring. The data never leaves; the intelligence stays local.</p>
+
+            <div class="image-figure">
+                <img src="/assets/blog/generated/on-device-ai-mobile-apps-2026-detail-1.svg" alt="Cybersecurity and data privacy concept with shield and lock icons on a digital interface">
+                <p class="image-caption">On-device AI keeps sensitive user data local, eliminating transmission risks and compliance headaches</p>
+            </div>
+            
+            <h3>2. Latency That Cloud Can't Match</h3>
+            
+            <p>Real-time features demand real-time responses. A cloud round-trip might take 200-500ms under ideal conditions. On-device inference runs in <strong>10-50ms</strong>. For applications like live video filters, real-time language translation, or interactive gaming AI, this difference isn't incremental—it's transformative.</p>
+            
+            <p>Consider camera applications. When a user points their phone at a landmark and expects augmented reality information overlaid in real-time, even slight delays break immersion. On-device models make this seamless. As <a href="https://www.f22labs.com/blogs/what-is-on-device-ai-a-complete-guide/" target="_blank">F22 Labs explains</a>, tools like ExecuTorch and TensorFlow Lite are making edge deployment practical for increasingly complex models.</p>
+            
+            <h3>3. Offline Functionality</h3>
+            
+            <p>Not every user has reliable connectivity. In-flight mode, underground transit, remote locations, or congested networks—on-device AI works everywhere. This isn't just a nice-to-have for emerging markets; it's a competitive advantage for any app where users expect consistent functionality regardless of connectivity.</p>
+
+            <div class="video-embed">
+                <iframe src="https://www.youtube.com/embed/7xTGNNLPyMI" title="On-Device Machine Learning Explained" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <p class="video-caption">Google's deep dive into on-device ML architecture and implementation patterns</p>
+            
+            <h2>The Technical Landscape: Tools That Actually Work</h2>
+            
+            <p>Deploying AI on mobile devices used to require deep expertise in model optimization and platform-specific development. In 2026, the toolchain has matured dramatically. Here are the platforms delivering real results:</p>
+            
+            <h3>TensorFlow Lite: The Cross-Platform Standard</h3>
+            
+            <p>Google's TensorFlow Lite remains the workhorse of mobile machine learning. With support for iOS, Android, and embedded systems, it enables developers to convert trained models into optimized mobile formats. The <a href="https://unfoldlabs.com/blogs/top-11-ways-ai-is-redefining-mobile-application-development-in-2026.html" target="_blank">Unfold Labs team</a> notes that TensorFlow Lite's quantization and delegation capabilities (using GPU and NPU acceleration) have made it viable for production workloads that would have required cloud processing just two years ago.</p>
+            
+            <p>Key capabilities include:</p>
+            <ul>
+                <li><strong>Model quantization:</strong> Reducing model size by 75% with minimal accuracy loss</li>
+                <li><strong>Hardware acceleration:</strong> GPU and Neural Processing Unit (NPU) delegation</li>
+                <li><strong>Cross-platform deployment:</strong> Single model serving both iOS and Android</li>
+                <li><strong>Task library:</strong> Pre-built solutions for common use cases (vision, text, audio)</li>
+            </ul>
+            
+            <h3>Core ML &amp; Core ML Tools (Apple Ecosystem)</h3>
+            
+            <p>For iOS developers, Apple's Core ML framework offers tight integration with the Neural Engine available in modern iPhones and iPads. The performance gains are substantial—models can run up to <strong>9x faster</strong> on Neural Engine compared to CPU alone. With Core ML Tools, developers can convert models from PyTorch, TensorFlow, and other frameworks into the Core ML format.</p>
+            
+            <h3>Gemini Nano &amp; Android GenAI APIs</h3>
+            
+            <p>Google's most significant 2026 announcement for Android developers is <a href="https://developer.android.com/ai" target="_blank">Gemini Nano</a>—a compact large language model designed specifically for on-device operation. Through ML Kit's GenAI APIs, developers can integrate text generation, smart replies, and summarization without managing model infrastructure. This marks a watershed moment: LLM capabilities, previously requiring substantial cloud resources, now run on mid-range Android devices.</p>
+
+            <div class="image-figure">
+                <img src="/assets/blog/generated/on-device-ai-mobile-apps-2026-detail-2.svg" alt="Developer working with code on multiple screens showing machine learning frameworks">
+                <p class="image-caption">Modern mobile development increasingly requires fluency in ML frameworks alongside traditional app architecture</p>
+            </div>
+            
+            <h2>Real-World Applications Moving to the Edge</h2>
+            
+            <p>Theory is useful, but production examples prove the concept. Here are categories where on-device AI is already outperforming cloud alternatives:</p>
+            
+            <h3>Computer Vision &amp; AR</h3>
+            <p>Real-time object detection, pose estimation, and segmentation power augmented reality experiences, photography enhancements, and accessibility features. Running these on-device eliminates the lag that makes AR feel disconnected from reality. Snapchat, Instagram, and TikTok all process their core camera effects locally for this reason.</p>
+            
+            <h3>Natural Language Processing</h3>
+            <p>Smart replies, grammar correction, and voice-to-text transcription have shifted dramatically toward on-device processing. Apple's keyboard predictions and Google's Gboard both run core NLP models locally, improving responsiveness and ensuring sensitive message content never leaves the device.</p>
+            
+            <h3>Audio &amp; Speech</h3>
+            <p>Real-time noise cancellation, voice isolation, and on-the-fly transcription are now standard features in video calling and recording apps. Processing audio locally eliminates the sync issues and latency that plague cloud-based transcription during live conversations.</p>
+            
+            <h3>Recommendation Engines</h3>
+            <p>Perhaps the most commercially impactful application: on-device recommendation models learn user preferences without exposing behavioral data to servers. <a href="https://www.miquido.com/blog/mobile-app-development-statistics/" target="_blank">Miquido's research</a> shows that retailers using on-device AI for personalized recommendations see <strong>up to 50% higher retention</strong> compared to cloud-based alternatives, partly because users trust the privacy model.</p>
+
+            <div class="video-embed">
+                <iframe src="https://www.youtube.com/embed/JrNjQJS6X1I" title="TensorFlow Lite On-Device ML Tutorial" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <p class="video-caption">Practical implementation guide for TensorFlow Lite on mobile devices</p>
+            
+            <h2>Implementation Strategy: From Cloud to Edge</h2>
+            
+            <p>Migrating AI features from cloud to device requires more than downloading a model. Here's a practical roadmap:</p>
+            
+            <h3>Phase 1: Model Selection &amp; Optimization (2-3 weeks)</h3>
+            <ul>
+                <li><strong>Evaluate model size constraints:</strong> Target under 50MB for most applications; under 10MB for features requiring instant loading</li>
+                <li><strong>Apply quantization:</strong> Convert FP32 weights to INT8 or FP16; expect 2-4x size reduction with 1-3% accuracy tradeoff</li>
+                <li><strong>Prune unnecessary layers:</strong> Remove features your specific use case doesn't require</li>
+                <li><strong>Benchmark on target devices:</strong> Test on mid-range hardware, not just your development flagship</li>
+            </ul>
+            
+            <h3>Phase 2: Hybrid Architecture Design (3-4 weeks)</h3>
+            <ul>
+                <li><strong>Define the split:</strong> Which tasks run locally vs. in the cloud? Simple inference local; model training and complex generation in cloud</li>
+                <li><strong>Build fallback mechanisms:</strong> When local models fail or are unavailable, gracefully degrade to cloud or non-AI alternatives</li>
+                <li><strong>Implement model updates:</strong> Ship model improvements via app updates or background downloads without full app releases</li>
+                <li><strong>Monitor performance metrics:</strong> Track inference time, memory usage, battery impact, and thermal effects</li>
+            </ul>
+            
+            <h3>Phase 3: Testing &amp; Optimization (Ongoing)</h3>
+            <ul>
+                <li><strong>Battery impact analysis:</strong> Continuous AI inference can drain batteries rapidly; optimize inference frequency</li>
+                <li><strong>Thermal throttling awareness:</strong> Heavy ML workloads trigger CPU/GPU throttling; design adaptive quality levels</li>
+                <li><strong>A/B test against cloud versions:</strong> Verify that local models meet or exceed cloud accuracy for your use case</li>
+                <li><strong>Gather user trust signals:</strong> Monitor whether on-device processing improves user retention and app store ratings</li>
+            </ul>
+
+            <div class="image-figure">
+                <img src="/assets/blog/generated/on-device-ai-mobile-apps-2026-detail-3.svg" alt="Team of developers collaborating on mobile app architecture in a modern workspace">
+                <p class="image-caption">Successful on-device AI requires collaboration between ML engineers and mobile developers—silos don't work</p>
+            </div>
+            
+            <h2>The Challenges Nobody Talks About</h2>
+            
+            <p>On-device AI isn't a magic bullet. Be prepared for these realities:</p>
+            
+            <h3>Model Size vs. Capability Tradeoffs</h3>
+            <p>A 500MB LLM can't ship inside a mobile app. Compression techniques help, but fundamentally, on-device models are smaller and less capable than their cloud counterparts. The art is finding the 20% of capabilities that deliver 80% of user value and optimizing ruthlessly for those.</p>
+            
+            <h3>Hardware Fragmentation</h3>
+            <p>Not all devices have NPUs or substantial GPU compute. Your model needs graceful degradation paths for older hardware, which complicates testing matrices significantly.</p>
+            
+            <h3>Update Cycles</h3>
+            <p>Cloud models improve continuously. On-device models improve when users update your app. Consider dynamic model loading architectures that can fetch optimized models independently of app releases.</p>
+            
+            <h3>Development Complexity</h3>
+            <p>Mobile developers now need to understand quantization, delegation, memory mapping, and thermal constraints. Cross-training your team or hiring ML-mobile specialists is often necessary.</p>
+            
+            <div class="cta-box">
+                <h3>Building AI Into Your Mobile Strategy?</h3>
+                <p>At Paper Trail, we're exploring the edge of what's possible with on-device intelligence. Follow our journey as we build the next generation of privacy-first mobile experiences.</p>
+                <a href="/blog/#newsletter" class="btn btn-white">Subscribe to The Paper Trail</a>
+            </div>
+            
+            <div class="references-section">
+                <h3>References &amp; Further Reading</h3>
+                <ul class="references-list">
+                    <li><a href="https://www.businessofapps.com/data/ai-app-market/" target="_blank">AI App Revenue and Usage Statistics (2026)</a> — Business of Apps — Comprehensive market data on AI adoption across mobile platforms</li>
+                    <li><a href="https://base44.com/blog/app-development-statistics" target="_blank">App Development Statistics 2026: AI Adoption &amp; What They Mean for Builders</a> — Base44 — Analysis of AI integration trends and low-code adoption rates</li>
+                    <li><a href="https://developer.android.com/ai" target="_blank">AI on Android</a> — Android Developers — Official documentation for Gemini Nano, ML Kit, and on-device GenAI APIs</li>
+                    <li><a href="https://www.f22labs.com/blogs/what-is-on-device-ai-a-complete-guide/" target="_blank">What Is On-Device AI? A Complete Guide for 2026</a> — F22 Labs — Technical deep dive into edge computing architectures and tools</li>
+                    <li><a href="https://www.miquido.com/blog/mobile-app-development-statistics/" target="_blank">Mobile App Development Statistics 2026</a> — Miquido — Research on AI-driven retail experiences and user retention metrics</li>
+                    <li><a href="https://unfoldlabs.com/blogs/top-11-ways-ai-is-redefining-mobile-application-development-in-2026.html" target="_blank">AI in Mobile App Development 2026: 11 Transformative Ways</a> — Unfold Labs — Framework-specific implementation guidance for TensorFlow Lite</li>
+                </ul>
+            </div>
+            
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="/" class="brand">
+                        <svg class="brand-logo" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="48" height="48" rx="8" fill="#dc2626"/>
+                            <path d="M14 12h20v4H14v-4zm0 10h20v4H14v-4zm0 10h14v4H14v-4z" fill="white"/>
+                        </svg>
+                        <span>Paper Trail</span>
+                    </a>
+                    <p class="footer-description">Writing the future of mobile experiences from New Zealand.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="/apps/reel-reviews/">Reel Reviews</a></li>
+                        <li><a href="/apps/coming-soon/">Coming Soon</a></li>
+                        <li><a href="/blog/">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="/contact.html">Contact</a></li>
+                        <li><a href="/privacy-policy.html">Privacy</a></li>
+                        <li><a href="/terms-of-service.html">Terms</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="mailto:admin@typewrite.club">Email</a></li>
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Paper Trail Limited. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
